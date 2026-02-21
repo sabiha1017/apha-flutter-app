@@ -1,0 +1,38 @@
+# Top-level include for recommended Flutter lints
+include: package:flutter_lints/flutter.yaml
+
+# Analyzer configuration
+analyzer:
+  errors:
+    duplicate_ignore: ignore
+    deprecated_member_use: ignore
+    prefer_single_quotes: ignore
+    unnecessary_to_list_in_spreads: ignore
+    use_build_context_synchronously: ignore
+    unused_element: ignore
+    prefer_const_declarations: ignore
+    unused_local_variable: ignore
+    unnecessary_import: ignore
+    prefer_const_constructors: ignore
+    unused_field: ignore
+    prefer_interpolation_to_compose_strings: ignore
+    curly_braces_in_flow_control_structures: ignore
+    prefer_const_literals_to_create_immutables: ignore
+    camel_case_types: ignore
+    no_logic_in_create_state: ignore
+    unused_import: ignore
+    use_super_parameters: ignore
+linter:
+  rules:
+    # General code style rules
+    avoid_print: false               # Allow using print() for debugging
+    prefer_single_quotes: true       # Use single quotes for strings
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    unnecessary_this: true
+    prefer_final_fields: true
+    avoid_unused_constructor_parameters: true
+
+    # Flutter-specific rules
+    use_key_in_widget_constructors: true
+    avoid_unnecessary_containers: true
